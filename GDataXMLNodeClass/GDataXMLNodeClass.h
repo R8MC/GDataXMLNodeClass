@@ -16,3 +16,4 @@ FOUNDATION_EXPORT const unsigned char GDataXMLNodeClassVersionString[];
 // In this header, you should import all the public headers of your framework using statements like #import <GDataXMLNodeClass/PublicHeader.h>
 
 
+#import <GDataXMLNodeClass/GDataXMLNode.h>

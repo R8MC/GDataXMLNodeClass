@@ -8,12 +8,21 @@
 
 /* Begin PBXBuildFile section */
 		8C866EB926050BD7008FFBF3 /* GDataXMLNodeClass.h in Headers */ = {isa = PBXBuildFile; fileRef = 8C866EB726050BD7008FFBF3 /* GDataXMLNodeClass.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		8C866EC226050C05008FFBF3 /* GDataXMLNode.h in Headers */ = {isa = PBXBuildFile; fileRef = 8C866EC026050C05008FFBF3 /* GDataXMLNode.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		8C866EC326050C05008FFBF3 /* GDataXMLNode.m in Sources */ = {isa = PBXBuildFile; fileRef = 8C866EC126050C05008FFBF3 /* GDataXMLNode.m */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		8C866EB426050BD7008FFBF3 /* GDataXMLNodeClass.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = GDataXMLNodeClass.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		8C866EB726050BD7008FFBF3 /* GDataXMLNodeClass.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = GDataXMLNodeClass.h; sourceTree = "<group>"; };
 		8C866EB826050BD7008FFBF3 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		8C866EC026050C05008FFBF3 /* GDataXMLNode.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GDataXMLNode.h; sourceTree = "<group>"; };
+		8C866EC126050C05008FFBF3 /* GDataXMLNode.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GDataXMLNode.m; sourceTree = "<group>"; };
+		8C866ED726051242008FFBF3 /* libxml2.2.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libxml2.2.tbd; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX11.1.sdk/usr/lib/libxml2.2.tbd; sourceTree = DEVELOPER_DIR; };
+		8C866ED826051242008FFBF3 /* libxslt.1.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libxslt.1.tbd; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX11.1.sdk/usr/lib/libxslt.1.tbd; sourceTree = DEVELOPER_DIR; };
+		8C866ED926051242008FFBF3 /* libxml2.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libxml2.tbd; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX11.1.sdk/usr/lib/libxml2.tbd; sourceTree = DEVELOPER_DIR; };
+		8C866EDA26051242008FFBF3 /* libxpc.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libxpc.tbd; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX11.1.sdk/usr/lib/system/libxpc.tbd; sourceTree = DEVELOPER_DIR; };
+		8C866EDB26051242008FFBF3 /* libxslt.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libxslt.tbd; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX11.1.sdk/usr/lib/libxslt.tbd; sourceTree = DEVELOPER_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -32,6 +41,7 @@
 			children = (
 				8C866EB626050BD7008FFBF3 /* GDataXMLNodeClass */,
 				8C866EB526050BD7008FFBF3 /* Products */,
+				8C866ED626051242008FFBF3 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -46,10 +56,24 @@
 		8C866EB626050BD7008FFBF3 /* GDataXMLNodeClass */ = {
 			isa = PBXGroup;
 			children = (
+				8C866EC026050C05008FFBF3 /* GDataXMLNode.h */,
+				8C866EC126050C05008FFBF3 /* GDataXMLNode.m */,
 				8C866EB726050BD7008FFBF3 /* GDataXMLNodeClass.h */,
 				8C866EB826050BD7008FFBF3 /* Info.plist */,
 			);
 			path = GDataXMLNodeClass;
+			sourceTree = "<group>";
+		};
+		8C866ED626051242008FFBF3 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				8C866ED726051242008FFBF3 /* libxml2.2.tbd */,
+				8C866ED926051242008FFBF3 /* libxml2.tbd */,
+				8C866EDA26051242008FFBF3 /* libxpc.tbd */,
+				8C866ED826051242008FFBF3 /* libxslt.1.tbd */,
+				8C866EDB26051242008FFBF3 /* libxslt.tbd */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -59,6 +83,7 @@
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8C866EC226050C05008FFBF3 /* GDataXMLNode.h in Headers */,
 				8C866EB926050BD7008FFBF3 /* GDataXMLNodeClass.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -130,6 +155,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8C866EC326050C05008FFBF3 /* GDataXMLNode.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
